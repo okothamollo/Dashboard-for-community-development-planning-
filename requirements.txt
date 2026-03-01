@@ -1,0 +1,6 @@
+streamlit
+pandas
+geopandas
+osmnx
+plotly
+openpyxl
